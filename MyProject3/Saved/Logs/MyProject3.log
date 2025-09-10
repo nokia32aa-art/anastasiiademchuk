@@ -1,0 +1,976 @@
+﻿Log file open, 09/10/25 16:06:48
+LogWindows: Failed to load 'aqProf.dll' (GetLastError=126)
+LogWindows: File 'aqProf.dll' does not exist
+LogWindows: Failed to load 'VtuneApi.dll' (GetLastError=126)
+LogWindows: File 'VtuneApi.dll' does not exist
+LogWindows: Failed to load 'VtuneApi32e.dll' (GetLastError=126)
+LogWindows: File 'VtuneApi32e.dll' does not exist
+LogConsoleResponse: Display: Failed to find resolution value strings in scalability ini. Falling back to default.
+LogConsoleResponse: Display: Failed to find resolution value strings in scalability ini. Falling back to default.
+LogInit: Display: Running engine for game: MyProject3
+LogPlatformFile: Not using cached read wrapper
+LogTaskGraph: Started task graph with 5 named threads and 35 total threads with 3 sets of task threads.
+LogStats: Stats thread started at 0.157241
+LogICUInternationalization: ICU TimeZone Detection - Raw Offset: +1:00, Platform Override: ''
+LogInit: Display: Loading text-based GConfig....
+LogPluginManager: Mounting plugin MeshPainting
+LogPluginManager: Mounting plugin XGEController
+LogPluginManager: Mounting plugin Paper2D
+LogPluginManager: Mounting plugin LiveLink
+LogPluginManager: Mounting plugin EnvironmentQueryEditor
+LogPluginManager: Mounting plugin AISupport
+LogPluginManager: Mounting plugin LightPropagationVolume
+LogPluginManager: Mounting plugin OodleData
+LogPluginManager: Mounting plugin OodleNetwork
+LogPluginManager: Mounting plugin CameraShakePreviewer
+LogPluginManager: Mounting plugin GameplayCameras
+LogPluginManager: Mounting plugin DatasmithContent
+LogPluginManager: Mounting plugin VariantManagerContent
+LogPluginManager: Mounting plugin Niagara
+LogPluginManager: Mounting plugin AlembicImporter
+LogPluginManager: Mounting plugin AutomationUtils
+LogPluginManager: Mounting plugin BackChannel
+LogPluginManager: Mounting plugin ChaosCloth
+LogPluginManager: Mounting plugin ChaosClothEditor
+LogPluginManager: Mounting plugin ChaosEditor
+LogPluginManager: Mounting plugin ChaosNiagara
+LogPluginManager: Mounting plugin ChaosSolverPlugin
+LogPluginManager: Mounting plugin CharacterAI
+LogPluginManager: Mounting plugin GeometryCache
+LogPluginManager: Mounting plugin GeometryCollectionPlugin
+LogPluginManager: Mounting plugin GeometryProcessing
+LogPluginManager: Mounting plugin MotoSynth
+LogPluginManager: Mounting plugin OpenImageDenoise
+LogPluginManager: Mounting plugin AssetManagerEditor
+LogPluginManager: Mounting plugin PlanarCut
+LogPluginManager: Mounting plugin ProxyLODPlugin
+LogPluginManager: Mounting plugin PlatformCrypto
+LogPluginManager: Mounting plugin PythonScriptPlugin
+LogPluginManager: Mounting plugin CryptoKeys
+LogPluginManager: Mounting plugin CurveEditorTools
+LogPluginManager: Mounting plugin DataValidation
+LogPluginManager: Mounting plugin GameplayTagsEditor
+LogPluginManager: Mounting plugin MacGraphicsSwitching
+LogPluginManager: Mounting plugin FacialAnimation
+LogPluginManager: Mounting plugin GeometryMode
+LogPluginManager: Mounting plugin MaterialAnalyzer
+LogPluginManager: Mounting plugin SkeletalReduction
+LogPluginManager: Mounting plugin MobileLauncherProfileWizard
+LogPluginManager: Mounting plugin PluginBrowser
+LogPluginManager: Mounting plugin SpeedTreeImporter
+LogPluginManager: Mounting plugin LuminPlatformFeatures
+LogPluginManager: Mounting plugin MagicLeap
+LogPluginManager: Mounting plugin MagicLeapLightEstimation
+LogPluginManager: Mounting plugin MagicLeapMedia
+LogPluginManager: Mounting plugin MagicLeapPassableWorld
+LogPluginManager: Mounting plugin MLSDK
+LogPluginManager: Mounting plugin AndroidMedia
+LogPluginManager: Mounting plugin AvfMedia
+LogPluginManager: Mounting plugin ImgMedia
+LogPluginManager: Mounting plugin MediaCompositing
+LogPluginManager: Mounting plugin MediaPlayerEditor
+LogPluginManager: Mounting plugin WmfMedia
+LogPluginManager: Mounting plugin WebMMedia
+LogPluginManager: Mounting plugin ActorSequence
+LogPluginManager: Mounting plugin LevelSequenceEditor
+LogPluginManager: Mounting plugin MatineeToLevelSequence
+LogPluginManager: Mounting plugin TemplateSequence
+LogPluginManager: Mounting plugin TcpMessaging
+LogPluginManager: Mounting plugin LauncherChunkInstaller
+LogPluginManager: Mounting plugin UdpMessaging
+LogPluginManager: Mounting plugin OnlineSubsystem
+LogPluginManager: Mounting plugin OnlineSubsystemNull
+LogPluginManager: Mounting plugin OnlineSubsystemUtils
+LogPluginManager: Mounting plugin ActorLayerUtilities
+LogPluginManager: Mounting plugin AndroidDeviceProfileSelector
+LogPluginManager: Mounting plugin AndroidMoviePlayer
+LogPluginManager: Mounting plugin AndroidPermission
+LogPluginManager: Mounting plugin AppleImageUtils
+LogPluginManager: Mounting plugin AppleMoviePlayer
+LogPluginManager: Mounting plugin ArchVisCharacter
+LogPluginManager: Mounting plugin AssetTags
+LogPluginManager: Mounting plugin AudioCapture
+LogPluginManager: Mounting plugin AudioSynesthesia
+LogPluginManager: Mounting plugin CableComponent
+LogPluginManager: Mounting plugin ChunkDownloader
+LogPluginManager: Mounting plugin CustomMeshComponent
+LogPluginManager: Mounting plugin EditableMesh
+LogPluginManager: Mounting plugin ExampleDeviceProfileSelector
+LogPluginManager: Mounting plugin ScreenshotTools
+LogPluginManager: Mounting plugin Takes
+LogPluginManager: Mounting plugin GoogleCloudMessaging
+LogPluginManager: Mounting plugin GooglePAD
+LogPluginManager: Mounting plugin IOSDeviceProfileSelector
+LogPluginManager: Mounting plugin LinuxDeviceProfileSelector
+LogPluginManager: Mounting plugin LocationServicesBPLibrary
+LogPluginManager: Mounting plugin MobilePatchingUtils
+LogPluginManager: Mounting plugin OpenXR
+LogPluginManager: Mounting plugin OpenXRHandTracking
+LogPluginManager: Mounting plugin OpenXREyeTracker
+LogPluginManager: Mounting plugin PhysXVehicles
+LogPluginManager: Mounting plugin PostSplashScreen
+LogPluginManager: Mounting plugin ProceduralMeshComponent
+LogPluginManager: Mounting plugin PropertyAccessEditor
+LogPluginManager: Mounting plugin RuntimePhysXCooking
+LogPluginManager: Mounting plugin SignificanceManager
+LogPluginManager: Mounting plugin SoundFields
+LogPluginManager: Mounting plugin Synthesis
+LogPluginManager: Mounting plugin WindowsMoviePlayer
+LogPluginManager: Mounting plugin WebMMoviePlayer
+LogPluginManager: Mounting plugin AnimationSharing
+LogPluginManager: Mounting plugin CLionSourceCodeAccess
+LogPluginManager: Mounting plugin CodeLiteSourceCodeAccess
+LogPluginManager: Mounting plugin GitSourceControl
+LogPluginManager: Mounting plugin KDevelopSourceCodeAccess
+LogPluginManager: Mounting plugin NullSourceCodeAccess
+LogPluginManager: Mounting plugin PerforceSourceControl
+LogPluginManager: Mounting plugin PixWinPlugin
+LogPluginManager: Mounting plugin PlasticSourceControl
+LogPluginManager: Mounting plugin PluginUtils
+LogPluginManager: Mounting plugin PropertyAccessNode
+LogPluginManager: Mounting plugin RiderSourceCodeAccess
+LogPluginManager: Mounting plugin SubversionSourceControl
+LogPluginManager: Mounting plugin TextureFormatOodle
+LogPluginManager: Mounting plugin UObjectPlugin
+LogPluginManager: Mounting plugin VisualStudioSourceCodeAccess
+LogPluginManager: Mounting plugin VisualStudioCodeSourceCodeAccess
+LogPluginManager: Mounting plugin XCodeSourceCodeAccess
+LogPluginManager: Mounting plugin ContentBrowserAssetDataSource
+LogPluginManager: Mounting plugin ContentBrowserFileDataSource
+LogPluginManager: Mounting plugin ContentBrowserClassDataSource
+LogPluginManager: Mounting plugin OnlineSubsystemGooglePlay
+LogPluginManager: Mounting plugin OnlineSubsystemIOS
+LogPluginManager: Mounting plugin OculusVR
+LogPluginManager: Mounting plugin SteamVR
+LogInit: Using libcurl 7.55.1-DEV
+LogInit:  - built for x86_64-pc-win32
+LogInit:  - supports SSL with OpenSSL/1.1.1
+LogInit:  - supports HTTP deflate (compression) using libz 1.2.8
+LogInit:  - other features:
+LogInit:      CURL_VERSION_SSL
+LogInit:      CURL_VERSION_LIBZ
+LogInit:      CURL_VERSION_IPV6
+LogInit:      CURL_VERSION_ASYNCHDNS
+LogInit:      CURL_VERSION_LARGEFILE
+LogInit:      CURL_VERSION_IDN
+LogInit:  CurlRequestOptions (configurable via config and command line):
+LogInit:  - bVerifyPeer = true  - Libcurl will verify peer certificate
+LogInit:  - bUseHttpProxy = false  - Libcurl will NOT use HTTP proxy
+LogInit:  - bDontReuseConnections = false  - Libcurl will reuse connections
+LogInit:  - MaxHostConnections = 16  - Libcurl will limit the number of connections to a host
+LogInit:  - LocalHostAddr = Default
+LogInit:  - BufferSize = 65536
+LogOnline: OSS: Creating online subsystem instance for: NULL
+LogInit: WinSock: version 1.1 (2.2), MaxSocks=32767, MaxUdp=65467
+LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for module [NULL]
+PixWinPlugin: PIX capture plugin failed to initialize! Check that the process is launched from PIX.
+LogOculusPluginWrapper: OculusPlugin initialized successfully
+LogHMD: Failed initializing OVRPlugin 1.59.0
+LogInit: Build: ++UE4+Release-4.27-CL-18319896
+LogInit: Engine Version: 4.27.2-18319896+++UE4+Release-4.27
+LogInit: Compatible Engine Version: 4.27.0-17155196+++UE4+Release-4.27
+LogInit: Net CL: 17155196
+LogInit: OS: Windows 10 (Release 2009) (), CPU: 12th Gen Intel(R) Core(TM) i5-12400F, GPU: NVIDIA GeForce RTX 4060
+LogInit: Compiled (64-bit): Nov 30 2021 07:12:08
+LogInit: Compiled with Visual C++: 19.24.28315.00
+LogInit: Build Configuration: Development
+LogInit: Branch Name: ++UE4+Release-4.27
+LogInit: Command Line: 
+LogInit: Base Directory: C:/Program Files/Epic Games/UE_4.27/Engine/Binaries/Win64/
+LogInit: Allocator: TBB
+LogInit: Installed Engine Build: 1
+LogDevObjectVersion: Number of dev versions registered: 29
+LogDevObjectVersion:   Dev-Blueprints (B0D832E4-1F89-4F0D-ACCF-7EB736FD4AA2): 10
+LogDevObjectVersion:   Dev-Build (E1C64328-A22C-4D53-A36C-8E866417BD8C): 0
+LogDevObjectVersion:   Dev-Core (375EC13C-06E4-48FB-B500-84F0262A717E): 4
+LogDevObjectVersion:   Dev-Editor (E4B068ED-F494-42E9-A231-DA0B2E46BB41): 40
+LogDevObjectVersion:   Dev-Framework (CFFC743F-43B0-4480-9391-14DF171D2073): 37
+LogDevObjectVersion:   Dev-Mobile (B02B49B5-BB20-44E9-A304-32B752E40360): 3
+LogDevObjectVersion:   Dev-Networking (A4E4105C-59A1-49B5-A7C5-40C4547EDFEE): 0
+LogDevObjectVersion:   Dev-Online (39C831C9-5AE6-47DC-9A44-9C173E1C8E7C): 0
+LogDevObjectVersion:   Dev-Physics (78F01B33-EBEA-4F98-B9B4-84EACCB95AA2): 14
+LogDevObjectVersion:   Dev-Platform (6631380F-2D4D-43E0-8009-CF276956A95A): 0
+LogDevObjectVersion:   Dev-Rendering (12F88B9F-8875-4AFC-A67C-D90C383ABD29): 45
+LogDevObjectVersion:   Dev-Sequencer (7B5AE74C-D270-4C10-A958-57980B212A5A): 13
+LogDevObjectVersion:   Dev-VR (D7296918-1DD6-4BDD-9DE2-64A83CC13884): 3
+LogDevObjectVersion:   Dev-LoadTimes (C2A15278-BFE7-4AFE-6C17-90FF531DF755): 1
+LogDevObjectVersion:   Private-Geometry (6EACA3D4-40EC-4CC1-B786-8BED09428FC5): 3
+LogDevObjectVersion:   Dev-AnimPhys (29E575DD-E0A3-4627-9D10-D276232CDCEA): 17
+LogDevObjectVersion:   Dev-Anim (AF43A65D-7FD3-4947-9873-3E8ED9C1BB05): 15
+LogDevObjectVersion:   Dev-ReflectionCapture (6B266CEC-1EC7-4B8F-A30B-E4D90942FC07): 1
+LogDevObjectVersion:   Dev-Automation (0DF73D61-A23F-47EA-B727-89E90C41499A): 1
+LogDevObjectVersion:   FortniteMain (601D1886-AC64-4F84-AA16-D3DE0DEAC7D6): 47
+LogDevObjectVersion:   FortniteRelease (E7086368-6B23-4C58-8439-1B7016265E91): 1
+LogDevObjectVersion:   Dev-Enterprise (9DFFBCD6-494F-0158-E221-12823C92A888): 10
+LogDevObjectVersion:   Dev-Niagara (F2AED0AC-9AFE-416F-8664-AA7FFA26D6FC): 1
+LogDevObjectVersion:   Dev-Destruction (174F1F0B-B4C6-45A5-B13F-2EE8D0FB917D): 10
+LogDevObjectVersion:   Dev-Physics-Ext (35F94A83-E258-406C-A318-09F59610247C): 41
+LogDevObjectVersion:   Dev-PhysicsMaterial-Chaos (B68FC16E-8B1B-42E2-B453-215C058844FE): 1
+LogDevObjectVersion:   Dev-CineCamera (B2E18506-4273-CFC2-A54E-F4BB758BBA07): 1
+LogDevObjectVersion:   Dev-VirtualProduction (64F58936-FD1B-42BA-BA96-7289D5D0FA4E): 1
+LogDevObjectVersion:   Dev-MediaFramework (6F0ED827-A609-4895-9C91-998D90180EA4): 2
+LogInit: Presizing for max 25165824 objects, including 0 objects not considered by GC, pre-allocating 0 bytes for permanent pool.
+LogConfig: Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/Config/Windows/Engine.ini]
+LogConfig: Setting CVar [[s.MinBulkDataSizeForAsyncLoading:131072]]
+LogConfig: Setting CVar [[s.AsyncLoadingThreadEnabled:0]]
+LogConfig: Setting CVar [[s.EventDrivenLoaderEnabled:1]]
+LogConfig: Setting CVar [[s.WarnIfTimeLimitExceeded:0]]
+LogConfig: Setting CVar [[s.TimeLimitExceededMultiplier:1.5]]
+LogConfig: Setting CVar [[s.TimeLimitExceededMinTime:0.005]]
+LogConfig: Setting CVar [[s.UseBackgroundLevelStreaming:1]]
+LogConfig: Setting CVar [[s.PriorityAsyncLoadingExtraTime:15.0]]
+LogConfig: Setting CVar [[s.LevelStreamingActorsUpdateTimeLimit:5.0]]
+LogConfig: Setting CVar [[s.PriorityLevelStreamingActorsUpdateExtraTime:5.0]]
+LogConfig: Setting CVar [[s.LevelStreamingComponentsRegistrationGranularity:10]]
+LogConfig: Setting CVar [[s.UnregisterComponentsTimeLimit:1.0]]
+LogConfig: Setting CVar [[s.LevelStreamingComponentsUnregistrationGranularity:5]]
+LogConfig: Setting CVar [[s.FlushStreamingOnExit:1]]
+LogInit: Object subsystem initialized
+LogConfig: Setting CVar [[con.DebugEarlyDefault:1]]
+LogConfig: Setting CVar [[r.setres:1280x720]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[r.VSync:0]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[r.RHICmdBypass:0]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererSettings] File [C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/Config/Windows/Engine.ini]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[r.GPUCrashDebugging:0]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererOverrideSettings] File [C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/Config/Windows/Engine.ini]
+[2025.09.10-14.06.49:191][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/Config/Windows/Engine.ini]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[s.MinBulkDataSizeForAsyncLoading:131072]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[s.AsyncLoadingThreadEnabled:0]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[s.EventDrivenLoaderEnabled:1]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[s.WarnIfTimeLimitExceeded:0]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[s.TimeLimitExceededMultiplier:1.5]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[s.TimeLimitExceededMinTime:0.005]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[s.UseBackgroundLevelStreaming:1]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[s.PriorityAsyncLoadingExtraTime:15.0]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[s.LevelStreamingActorsUpdateTimeLimit:5.0]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[s.PriorityLevelStreamingActorsUpdateExtraTime:5.0]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[s.LevelStreamingComponentsRegistrationGranularity:10]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[s.UnregisterComponentsTimeLimit:1.0]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[s.LevelStreamingComponentsUnregistrationGranularity:5]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[s.FlushStreamingOnExit:1]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.GarbageCollectionSettings] File [C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/Config/Windows/Engine.ini]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[gc.MaxObjectsNotConsideredByGC:1]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[gc.SizeOfPermanentObjectPool:0]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[gc.FlushStreamingOnGC:0]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[gc.NumRetriesBeforeForcingGC:10]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[gc.AllowParallelGC:1]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[gc.TimeBetweenPurgingPendingKillObjects:61.1]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[gc.MaxObjectsInEditor:25165824]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[gc.IncrementalBeginDestroyEnabled:1]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[gc.CreateGCClusters:1]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[gc.MinGCClusterSize:5]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[gc.ActorClusteringEnabled:0]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[gc.BlueprintClusteringEnabled:0]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[gc.UseDisregardForGCOnDedicatedServers:0]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Setting CVar [[gc.MultithreadedDestructionEnabled:1]]
+[2025.09.10-14.06.49:191][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.NetworkSettings] File [C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/Config/Windows/Engine.ini]
+[2025.09.10-14.06.49:191][  0]LogConfig: Applying CVar settings from Section [/Script/UnrealEd.CookerSettings] File [C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/Config/Windows/Engine.ini]
+[2025.09.10-14.06.49:203][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/Config/Windows/Scalability.ini]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.SkeletalMeshLODBias:0]]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.ViewDistanceScale:1.0]]
+[2025.09.10-14.06.49:203][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/Config/Windows/Scalability.ini]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.PostProcessAAQuality:4]]
+[2025.09.10-14.06.49:203][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/Config/Windows/Scalability.ini]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.LightFunctionQuality:1]]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.ShadowQuality:5]]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.Shadow.CSM.MaxCascades:10]]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.Shadow.MaxResolution:2048]]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.Shadow.MaxCSMResolution:2048]]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.Shadow.RadiusThreshold:0.01]]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.Shadow.DistanceScale:1.0]]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.DistanceFieldShadowing:1]]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.DistanceFieldAO:1]]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.AOQuality:2]]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.VolumetricFog:1]]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridPixelSize:8]]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridSizeZ:128]]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.VolumetricFog.HistoryMissSupersampleCount:4]]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.LightMaxDrawDistanceScale:1]]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.CapsuleShadows:1]]
+[2025.09.10-14.06.49:203][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/Config/Windows/Scalability.ini]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.MotionBlurQuality:4]]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMaxQuality:100]]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.AmbientOcclusionLevels:-1]]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.DepthOfFieldQuality:2]]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.RenderTargetPoolMin:400]]
+[2025.09.10-14.06.49:203][  0]LogConfig: Setting CVar [[r.LensFlareQuality:2]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.SceneColorFringeQuality:1]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.EyeAdaptationQuality:2]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.BloomQuality:5]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.FastBlurThreshold:100]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.Upscale.Quality:3]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.Tonemapper.GrainQuantization:1]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.LightShaftQuality:1]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.Filter.SizeScale:1]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.Tonemapper.Quality:5]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DOF.Gather.PostfilterMethod:1          ; Median3x3 postfilering method]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DOF.Scatter.BackgroundCompositing:2    ; additive background scattering]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/Config/Windows/Scalability.ini]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.Streaming.MipBias:0]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.Streaming.Boost:1]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.MaxAnisotropy:8]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.VT.MaxAnisotropy:8]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.Streaming.LimitPoolSizeToVRAM:0]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.Streaming.PoolSize:1000]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/Config/Windows/Scalability.ini]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.TranslucencyLightingVolumeDim:64]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.RefractionQuality:2]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.SSR.Quality:3]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.SSR.HalfResSceneColor:0]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.SceneColorFormat:4]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DetailMode:2]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.TranslucencyVolumeBlur:1]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.MaterialQualityLevel:1 ; High quality]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.AnisotropicMaterials:1]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.SSS.Scale:1]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.SSS.SampleSet:2]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.SSS.Quality:1]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.SSS.HalfRes:0]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.SSGI.Quality:3]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.EmitterSpawnRateScale:1.0]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.ParticleLightQuality:2]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountMaxPerSlice:4]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:128.0]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMax:128.0]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.SkyLight.RealTimeReflectionCapture:1]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/Config/Windows/Scalability.ini]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[foliage.DensityScale:1.0]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[grass.DensityScale:1.0]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/Config/Windows/Scalability.ini]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.IntegrationType:2]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.HairStrands.SkyAO.SampleCount:4]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.HairStrands.Visibility.MSAA.SamplePerPixel:4]]
+[2025.09.10-14.06.49:204][  0]LogInit: Selected Device Profile: [Windows]
+[2025.09.10-14.06.49:204][  0]LogInit: Applying CVar settings loaded from the selected device profile: [Windows]
+[2025.09.10-14.06.49:204][  0]LogHAL: Display: Platform has ~ 32 GB [34188464128 / 34359738368 / 32], which maps to Largest [LargestMinGB=32, LargerMinGB=12, DefaultMinGB=8, SmallerMinGB=6, SmallestMinGB=0)
+[2025.09.10-14.06.49:204][  0]LogInit: Going up to parent DeviceProfile []
+[2025.09.10-14.06.49:204][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/Config/Windows/Scalability.ini]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.SkeletalMeshLODBias:0]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.ViewDistanceScale:1.0]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/Config/Windows/Scalability.ini]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.PostProcessAAQuality:4]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/Config/Windows/Scalability.ini]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.LightFunctionQuality:1]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.ShadowQuality:5]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.Shadow.CSM.MaxCascades:10]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.Shadow.MaxResolution:2048]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.Shadow.MaxCSMResolution:2048]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.Shadow.RadiusThreshold:0.01]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.Shadow.DistanceScale:1.0]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DistanceFieldShadowing:1]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DistanceFieldAO:1]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.AOQuality:2]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.VolumetricFog:1]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridPixelSize:8]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridSizeZ:128]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.VolumetricFog.HistoryMissSupersampleCount:4]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.LightMaxDrawDistanceScale:1]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.CapsuleShadows:1]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/Config/Windows/Scalability.ini]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.MotionBlurQuality:4]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMaxQuality:100]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.AmbientOcclusionLevels:-1]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DepthOfFieldQuality:2]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.RenderTargetPoolMin:400]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.LensFlareQuality:2]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.SceneColorFringeQuality:1]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.EyeAdaptationQuality:2]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.BloomQuality:5]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.FastBlurThreshold:100]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.Upscale.Quality:3]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.Tonemapper.GrainQuantization:1]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.LightShaftQuality:1]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.Filter.SizeScale:1]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.Tonemapper.Quality:5]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DOF.Gather.PostfilterMethod:1          ; Median3x3 postfilering method]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DOF.Scatter.BackgroundCompositing:2    ; additive background scattering]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/Config/Windows/Scalability.ini]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.Streaming.MipBias:0]]
+[2025.09.10-14.06.49:204][  0]LogConfig: Setting CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.Streaming.Boost:1]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.MaxAnisotropy:8]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.VT.MaxAnisotropy:8]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.Streaming.LimitPoolSizeToVRAM:0]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.Streaming.PoolSize:1000]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/Config/Windows/Scalability.ini]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.TranslucencyLightingVolumeDim:64]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.RefractionQuality:2]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.SSR.Quality:3]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.SSR.HalfResSceneColor:0]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.SceneColorFormat:4]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.DetailMode:2]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.TranslucencyVolumeBlur:1]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.MaterialQualityLevel:1 ; High quality]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.AnisotropicMaterials:1]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.SSS.Scale:1]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.SSS.SampleSet:2]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.SSS.Quality:1]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.SSS.HalfRes:0]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.SSGI.Quality:3]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.EmitterSpawnRateScale:1.0]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.ParticleLightQuality:2]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountMaxPerSlice:4]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:128.0]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMax:128.0]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.SkyLight.RealTimeReflectionCapture:1]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/Config/Windows/Scalability.ini]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[foliage.DensityScale:1.0]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[grass.DensityScale:1.0]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/Config/Windows/Scalability.ini]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.IntegrationType:2]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.HairStrands.SkyAO.SampleCount:4]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[r.HairStrands.Visibility.MSAA.SamplePerPixel:4]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Applying CVar settings from Section [Startup] File [../../../Engine/Config/ConsoleVariables.ini]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[net.UseAdaptiveNetUpdateFrequency:0]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[p.chaos.AllowCreatePhysxBodies:1]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Setting CVar [[fx.SkipVectorVMBackendOptimizations:1]]
+[2025.09.10-14.06.49:205][  0]LogConfig: Applying CVar settings from Section [ConsoleVariables] File [C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/Config/Windows/Engine.ini]
+[2025.09.10-14.06.49:205][  0]LogConfig: Applying CVar settings from Section [ConsoleVariables] File [C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/Config/Windows/Editor.ini]
+[2025.09.10-14.06.49:205][  0]LogInit: Computer: PC070206BIEL
+[2025.09.10-14.06.49:205][  0]LogInit: User: uczen
+[2025.09.10-14.06.49:205][  0]LogInit: CPU Page size=4096, Cores=6
+[2025.09.10-14.06.49:205][  0]LogInit: High frequency timer resolution =10.000000 MHz
+[2025.09.10-14.06.49:205][  0]LogMemory: Memory total: Physical=31.8GB (32GB approx)
+[2025.09.10-14.06.49:205][  0]LogMemory: Platform Memory Stats for Windows
+[2025.09.10-14.06.49:205][  0]LogMemory: Process Physical Memory: 146.24 MB used, 146.25 MB peak
+[2025.09.10-14.06.49:205][  0]LogMemory: Process Virtual Memory: 131.74 MB used, 131.74 MB peak
+[2025.09.10-14.06.49:205][  0]LogMemory: Physical Memory: 6175.06 MB used,  26429.60 MB free, 32604.66 MB total
+[2025.09.10-14.06.49:205][  0]LogMemory: Virtual Memory: 134187296.00 MB used,  30432.83 MB free, 134217728.00 MB total
+[2025.09.10-14.06.49:208][  0]LogWindows: WindowsPlatformFeatures enabled
+[2025.09.10-14.06.49:219][  0]LogInit: Physics initialised using underlying interface: PhysX
+[2025.09.10-14.06.49:219][  0]LogInit: Using OS detected language (pl-PL).
+[2025.09.10-14.06.49:219][  0]LogInit: Using OS detected locale (pl-PL).
+[2025.09.10-14.06.49:222][  0]LogTextLocalizationManager: No specific localization for 'pl-PL' exists, so the 'pl' localization will be used.
+[2025.09.10-14.06.49:222][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/Editor/pl/Editor.locres' could not be opened for reading!
+[2025.09.10-14.06.49:222][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/EditorTutorials/pl/EditorTutorials.locres' could not be opened for reading!
+[2025.09.10-14.06.49:222][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/Keywords/pl/Keywords.locres' could not be opened for reading!
+[2025.09.10-14.06.49:222][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/Category/pl/Category.locres' could not be opened for reading!
+[2025.09.10-14.06.49:222][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/ToolTips/pl/ToolTips.locres' could not be opened for reading!
+[2025.09.10-14.06.49:222][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/PropertyNames/pl/PropertyNames.locres' could not be opened for reading!
+[2025.09.10-14.06.49:222][  0]LogTextLocalizationResource: LocRes '../../../Engine/Content/Localization/Engine/pl/Engine.locres' could not be opened for reading!
+[2025.09.10-14.06.49:223][  0]LogInit: Setting process to per monitor DPI aware
+[2025.09.10-14.06.49:229][  0]LogWindowsTextInputMethodSystem: Display: IME system deactivated.
+[2025.09.10-14.06.49:237][  0]LogSlate: New Slate User Created.  User Index 0, Is Virtual User: 0
+[2025.09.10-14.06.49:237][  0]LogSlate: Slate User Registered.  User Index 0, Is Virtual User: 0
+[2025.09.10-14.06.49:306][  0]LogD3D11RHI: Loaded GFSDK_Aftermath_Lib.x64.dll
+[2025.09.10-14.06.49:308][  0]LogHMD: Failed to initialize OpenVR with code 110
+[2025.09.10-14.06.49:308][  0]LogD3D11RHI: D3D11 min allowed feature level: 11_0
+[2025.09.10-14.06.49:308][  0]LogD3D11RHI: D3D11 max allowed feature level: 11_0
+[2025.09.10-14.06.49:308][  0]LogD3D11RHI: D3D11 adapters:
+[2025.09.10-14.06.49:428][  0]LogD3D11RHI:    0. 'NVIDIA GeForce RTX 4060' (Feature Level 11_0)
+[2025.09.10-14.06.49:428][  0]LogD3D11RHI:       7957/0/16302 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:1, VendorId:0x10de
+[2025.09.10-14.06.49:429][  0]LogD3D11RHI:    1. 'Microsoft Basic Render Driver' (Feature Level 11_0)
+[2025.09.10-14.06.49:429][  0]LogD3D11RHI:       0/0/16302 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:0, VendorId:0x1414
+[2025.09.10-14.06.49:429][  0]LogD3D11RHI: Chosen D3D11 Adapter:
+[2025.09.10-14.06.49:429][  0]LogD3D11RHI:     Description : NVIDIA GeForce RTX 4060
+[2025.09.10-14.06.49:429][  0]LogD3D11RHI:     VendorId    : 10de
+[2025.09.10-14.06.49:429][  0]LogD3D11RHI:     DeviceId    : 2882
+[2025.09.10-14.06.49:429][  0]LogD3D11RHI:     SubSysId    : 51611462
+[2025.09.10-14.06.49:429][  0]LogD3D11RHI:     Revision    : 00a1
+[2025.09.10-14.06.49:429][  0]LogD3D11RHI:     DedicatedVideoMemory : 8343519232 bytes
+[2025.09.10-14.06.49:429][  0]LogD3D11RHI:     DedicatedSystemMemory : 0 bytes
+[2025.09.10-14.06.49:429][  0]LogD3D11RHI:     SharedSystemMemory : 17094232064 bytes
+[2025.09.10-14.06.49:429][  0]LogD3D11RHI:     AdapterLuid : 0 44236
+[2025.09.10-14.06.49:432][  0]LogD3D11RHI: Creating new Direct3DDevice
+[2025.09.10-14.06.49:432][  0]LogD3D11RHI:     GPU DeviceId: 0x2882 (for the marketing name, search the web for "GPU Device Id")
+[2025.09.10-14.06.49:432][  0]LogWindows: EnumDisplayDevices:
+[2025.09.10-14.06.49:432][  0]LogWindows:    0. 'NVIDIA GeForce RTX 4060' (P:1 D:1)
+[2025.09.10-14.06.49:433][  0]LogWindows:    1. 'NVIDIA GeForce RTX 4060' (P:0 D:0)
+[2025.09.10-14.06.49:433][  0]LogWindows:    2. 'NVIDIA GeForce RTX 4060' (P:0 D:0)
+[2025.09.10-14.06.49:433][  0]LogWindows:    3. 'NVIDIA GeForce RTX 4060' (P:0 D:0)
+[2025.09.10-14.06.49:433][  0]LogWindows: DebugString: FoundDriverCount:4 
+[2025.09.10-14.06.49:433][  0]LogD3D11RHI:     Adapter Name: NVIDIA GeForce RTX 4060
+[2025.09.10-14.06.49:433][  0]LogD3D11RHI:   Driver Version: 560.94 (internal:32.0.15.6094, unified:560.94)
+[2025.09.10-14.06.49:433][  0]LogD3D11RHI:      Driver Date: 8-14-2024
+[2025.09.10-14.06.49:433][  0]LogRHI: Texture pool is 5569 MB (70% of 7957 MB)
+[2025.09.10-14.06.49:433][  0]LogD3D11RHI: Creating D3DDevice using adapter:
+[2025.09.10-14.06.49:433][  0]LogD3D11RHI:     Description : NVIDIA GeForce RTX 4060
+[2025.09.10-14.06.49:433][  0]LogD3D11RHI:     VendorId    : 10de
+[2025.09.10-14.06.49:433][  0]LogD3D11RHI:     DeviceId    : 2882
+[2025.09.10-14.06.49:433][  0]LogD3D11RHI:     SubSysId    : 51611462
+[2025.09.10-14.06.49:433][  0]LogD3D11RHI:     Revision    : 00a1
+[2025.09.10-14.06.49:433][  0]LogD3D11RHI:     DedicatedVideoMemory : 8343519232 bytes
+[2025.09.10-14.06.49:433][  0]LogD3D11RHI:     DedicatedSystemMemory : 0 bytes
+[2025.09.10-14.06.49:433][  0]LogD3D11RHI:     SharedSystemMemory : 17094232064 bytes
+[2025.09.10-14.06.49:433][  0]LogD3D11RHI:     AdapterLuid : 0 44236
+[2025.09.10-14.06.49:504][  0]LogD3D11RHI: RHI has support for 64 bit atomics
+[2025.09.10-14.06.49:504][  0]LogD3D11RHI: Async texture creation enabled
+[2025.09.10-14.06.49:504][  0]LogD3D11RHI: Array index from any shader is supported
+[2025.09.10-14.06.49:515][  0]LogD3D11RHI: GPU Timing Frequency: 1000.000000 (Debug: 2 1)
+[2025.09.10-14.06.49:529][  0]LogRHI: GeForceNow SDK initialized: 1
+[2025.09.10-14.06.49:724][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'AllDesktop'
+[2025.09.10-14.06.49:737][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android'
+[2025.09.10-14.06.49:737][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ASTC'
+[2025.09.10-14.06.49:737][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_DXT'
+[2025.09.10-14.06.49:737][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC2'
+[2025.09.10-14.06.49:737][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'AndroidClient'
+[2025.09.10-14.06.49:737][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ASTCClient'
+[2025.09.10-14.06.49:737][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_DXTClient'
+[2025.09.10-14.06.49:737][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC2Client'
+[2025.09.10-14.06.49:737][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_Multi'
+[2025.09.10-14.06.49:737][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_MultiClient'
+[2025.09.10-14.06.49:748][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOSClient'
+[2025.09.10-14.06.49:748][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOS'
+[2025.09.10-14.06.49:753][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Linux'
+[2025.09.10-14.06.49:755][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxNoEditor'
+[2025.09.10-14.06.49:758][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxClient'
+[2025.09.10-14.06.49:760][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxServer'
+[2025.09.10-14.06.49:765][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxAArch64NoEditor'
+[2025.09.10-14.06.49:768][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxAArch64Client'
+[2025.09.10-14.06.49:770][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxAArch64Server'
+[2025.09.10-14.06.49:783][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Lumin'
+[2025.09.10-14.06.49:783][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LuminClient'
+[2025.09.10-14.06.49:788][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'MacNoEditor'
+[2025.09.10-14.06.49:790][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Mac'
+[2025.09.10-14.06.49:793][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'MacClient'
+[2025.09.10-14.06.49:795][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'MacServer'
+[2025.09.10-14.06.49:801][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOSClient'
+[2025.09.10-14.06.49:801][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOS'
+[2025.09.10-14.06.49:806][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsNoEditor'
+[2025.09.10-14.06.49:808][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Windows'
+[2025.09.10-14.06.49:811][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsClient'
+[2025.09.10-14.06.49:813][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsServer'
+[2025.09.10-14.06.49:813][  0]LogTargetPlatformManager: Display: Building Assets For Windows
+[2025.09.10-14.06.49:817][  0]LogAudioDebug: Display: Lib vorbis DLL was dynamically loaded.
+[2025.09.10-14.06.49:833][  0]LogTextureFormatOodle: Display: Oodle Texture 2.9.0 init RDO Off
+[2025.09.10-14.06.49:849][  0]LogRendererCore: Ray tracing is disabled. Reason: r.RayTracing=0.
+[2025.09.10-14.06.49:850][  0]LogShaderCompilers: Guid format shader working directory is -30 characters bigger than the processId version (../../../../../../Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Intermediate/Shaders/WorkingDirectory/10776/).
+[2025.09.10-14.06.49:850][  0]LogShaderCompilers: Cleaned the shader compiler working directory 'C:/Users/uczen/AppData/Local/Temp/UnrealShaderWorkingDir/F509C00E48BB615E120A709AF50D1123/'.
+[2025.09.10-14.06.49:850][  0]LogXGEController: Cannot use XGE Controller as Incredibuild is not installed on this machine.
+[2025.09.10-14.06.49:850][  0]LogShaderCompilers: Cannot use XGE Shader Compiler as Incredibuild is not installed on this machine.
+[2025.09.10-14.06.49:850][  0]LogShaderCompilers: Display: Using Local Shader Compiler.
+[2025.09.10-14.06.50:373][  0]LogDerivedDataCache: Display: Max Cache Size: 512 MB
+[2025.09.10-14.06.50:416][  0]LogDerivedDataCache: Loaded boot cache 0.04s 94MB C:/Users/uczen/AppData/Local/UnrealEngine/4.27/DerivedDataCache/Boot.ddc.
+[2025.09.10-14.06.50:416][  0]LogDerivedDataCache: Display: Loaded Boot cache: C:/Users/uczen/AppData/Local/UnrealEngine/4.27/DerivedDataCache/Boot.ddc
+[2025.09.10-14.06.50:416][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  Pak pak cache file ../../../../../../Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/DerivedDataCache/DDC.ddp not found, will not use a pak cache.
+[2025.09.10-14.06.50:416][  0]LogDerivedDataCache: Unable to find inner node Pak for hierarchical cache Hierarchy.
+[2025.09.10-14.06.50:416][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  CompressedPak pak cache file ../../../../../../Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/DerivedDataCache/Compressed.ddp not found, will not use a pak cache.
+[2025.09.10-14.06.50:416][  0]LogDerivedDataCache: Unable to find inner node CompressedPak for hierarchical cache Hierarchy.
+[2025.09.10-14.06.50:429][  0]LogDerivedDataCache: Display: Pak cache opened for reading ../../../Engine/DerivedDataCache/Compressed.ddp.
+[2025.09.10-14.06.50:430][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  EnterprisePak pak cache file ../../../Enterprise/DerivedDataCache/Compressed.ddp not found, will not use a pak cache.
+[2025.09.10-14.06.50:430][  0]LogDerivedDataCache: Unable to find inner node EnterprisePak for hierarchical cache Hierarchy.
+[2025.09.10-14.06.50:433][  0]LogDerivedDataCache: Speed tests for C:/Users/uczen/AppData/Local/UnrealEngine/Common/DerivedDataCache took 0.00 seconds
+[2025.09.10-14.06.50:433][  0]LogDerivedDataCache: Display: Performance to C:/Users/uczen/AppData/Local/UnrealEngine/Common/DerivedDataCache: Latency=0.01ms. RandomReadSpeed=1750.49MBs, RandomWriteSpeed=329.00MBs. Assigned SpeedClass 'Local'
+[2025.09.10-14.06.50:434][  0]LogDerivedDataCache: Using Local data cache path C:/Users/uczen/AppData/Local/UnrealEngine/Common/DerivedDataCache: Writable
+[2025.09.10-14.06.50:434][  0]LogDerivedDataCache: Shared data cache path not found in *engine.ini, will not use an Shared cache.
+[2025.09.10-14.06.50:434][  0]LogDerivedDataCache: Unable to find inner node Shared for hierarchical cache Hierarchy.
+[2025.09.10-14.06.50:468][  0]LogSlate: Using FreeType 2.10.0
+[2025.09.10-14.06.50:468][  0]LogSlate: SlateFontServices - WITH_FREETYPE: 1, WITH_HARFBUZZ: 1
+[2025.09.10-14.06.50:484][  0]LogAssetRegistry: FAssetRegistry took 0.0018 seconds to start up
+[2025.09.10-14.06.50:623][  0]LogInit: Selected Device Profile: [Windows]
+[2025.09.10-14.06.50:623][  0]LogInit: Active device profile: [000001DCF3D1D100][000001DCE68D8100 49] Windows
+[2025.09.10-14.06.50:623][  0]LogInit: Profiles: [000001DCF3D1D100][000001DCE68D8100 49] Windows, [000001DCF3CEA700][000001DCE68E0280 49] WindowsNoEditor, [000001DCF3D1E200][000001DCF3BA8400 49] WindowsServer, [000001DCF3CE9900][000001DCF3BAC580 49] WindowsClient, [000001DCF3D1D700][000001DCF3BB0700 49] IOS, [000001DCF3CEA900][000001DCE68DC840 49] iPadAir, [000001DCF3D1FC00][000001DCF3BB4980 49] iPadAir2, [000001DCF3C95400][000001DCF3BBCBC0 49] IPadPro, [000001DCF3C95500][000001DCF3BB8C00 49] iPadAir3, [000001DCF3CEBA00][000001DCF3BC4D80 49] iPadAir4, [000001DCF3C96300][000001DCF3BC8F00 49] iPadMini2, [000001DCF3CEB100][000001DCF3BCD080 49] iPadMini3, [000001DCF3C96F00][000001DCF3BD1200 49] iPadMini4, [000001DCF3CE9E00][000001DCF3BD5380 49] iPadMini5, [000001DCF3CC1000][000001DCF3BDD640 49] iPhone6, [000001DCF3CC1100][000001DCF3BD9680 49] iPodTouch6, [000001DCF3D1F900][000001DCF3BE5940 49] iPhone7, [000001DCF3D1E900][000001DCF3BE1980 49] iPodTouch7, [000001DCF3C95000][000001DCF3BE9B00 49] iPhone5S, [000001DCF3D1EF00][000001DCF3BEC100 49] iPhone6Plus, [000001DCF3C97600][000001DCF4C00280 49] iPhone6S, [000001DCF3D1CC00][000001DCF4C04400 49] iPhone6SPlus, [000001DCF3D1DD00][000001DCF4C08580 49] iPhone7Plus, [000001DCF3CC0800][000001DCF4C0C700 49] iPhoneSE, [000001DCF3D1C400][000001DCF4C10880 49] iPhone8, [000001DCF3CC0900][000001DCF3BC09C0 49] iPhone8Plus, [000001DCF3CC2E00][000001DCF4C14B00 49] iPhoneX, [000001DCF3C95D00][000001DCF4C18C40 49] iPhoneXS, [000001DCF3CC2700][000001DCF4C1CD80 49] iPhoneXSMax, [000001DCF3C95C00][000001DCF4C24F00 49] iPhoneXR, [000001DCF3CC2800][000001DCF4C29080 49] iPhone11, [000001DCF3C94F00][000001DCF4C2D200 49] iPhone11Pro, [000001DCF3CC0B00][000001DCF4C31380 49] iPhone11ProMax, [000001DCF3C94D00][000001DCF4C35500 49] iPhoneSE2, [000001DCF3CC0E00][000001DCF4C39680 49] iPhone12Mini, [000001DCF3D1F800][000001DCF4C3D800 49] iPhone12, [000001DCF3CC3000][000001DCF4C41980 49] iPhone12Pro, [000001DCF3D1F700][000001DCF4C45B00 49] iPhone12ProMax, [000001DCF3CC1E00][000001DCF4C48100 49] iPadPro105, [000001DCF3D1D300][000001DCF4C4C280 49] iPadPro129, [000001DCF3CC3E00][000001DCF4C50400 49] iPadPro97, [000001DCF3D1DC00][000001DCF4C54580 49] iPadPro2_129, [000001DCF3CC2000][000001DCF4C58700 49] iPad5, [000001DCF3D1E300][000001DCF4C5C880 49] iPad6, [000001DCF3CC3B00][000001DCF4C60A00 49] iPad7, [000001DCF3D1DE00][000001DCF4C20B40 49] iPad8, [000001DCF3CC0A00][000001DCF4C64C80 49] iPadPro11, [000001DCF3D1E600][000001DCF4C68DC0 49] iPadPro2_11, [000001DCF3CC0F00][000001DCF4C6CF00 49] iPadPro3_129, [000001DCF3D1E800][000001DCF4C75080 49] iPadPro4_129, [000001DCF3CC3C00][000001DCF4C79200 49] AppleTV, [000001DCF3D1DA00][000001DCF4C7D380 49] AppleTV4K, [000001DCF3CC2600][000001DCF4C81500 49] TVOS, [000001DCF3D1E100][000001DCF4C85680 49] Mac, [000001DCF3CC2F00][000001DCF4C89800 49] MacClient, [000001DCF3D1EA00][000001DCF4C8D980 49] MacNoEditor, [000001DCF3CC2C00][000001DCF4C91B00 49] MacServer, [000001DCF3D1F000][000001DCF4C94100 49] Linux, [000001DCF3CC0400][000001DCF4C98280 49] LinuxAArch64, [000001DCF3D1C700][000001DCF4C9C400 49] LinuxNoEditor, [000001DCF3CC3700][000001DCF4CA0580 49] LinuxAArch64NoEditor, [000001DCF3D1FB00][000001DCF4D14700 49] LinuxClient, [000001DCF3CC3400][000001DCF4D1C880 49] LinuxAArch64Client, [000001DCF3D1FE00][000001DCE8770A00 49] LinuxServer, [000001DCF3CC0700][000001DCE864CB80 49] LinuxAArch64Server, [000001DCF3D1DF00][000001DCE87A8D00 49] Android, [000001DCF3CC2A00][000001DCF4C70E40 49] Android_Low, [000001DCF3D1ED00][000001DCE848AF80 49] Android_Mid, [000001DCF3CC1F00][000001DCE848F0C0 49] Android_High, [000001DCF3D1EB00][000001DCE8497240 49] Android_Default, [000001DCF3CC0100][000001DCF4FAD3C0 49] Android_Adreno4xx, [000001DCF3D1C500][000001DCF4FB5540 49] Android_Adreno5xx_Low, [000001DCF3CC1400][000001DCF4FBD6C0 49] Android_Adreno5xx, [000001DCF3D1F400][000001DCF4FC5840 49] Android_Adreno6xx, [000001DCF3CC2300][000001DCF4FC99C0 49] Android_Adreno6xx_Vulkan, [000001DCF3D1FD00][000001DCF4FCDB40 49] Android_Mali_T6xx, [000001DCF3CC0200][000001DCF4FF6140 49] Android_Mali_T7xx, [000001DCF3D1F600][000001DCF4FFA2C0 49] Android_Mali_T8xx, [000001DCF3CC3200][000001DCF4CAC440 49] Android_Mali_G71, [000001DCF3C97100][000001DCF4CDC5C0 49] Android_Mali_G72, [000001DCF3CEAF00][000001DCF4D10740 49] Android_Mali_G72_Vulkan, [000001DCF3C96B00][000001DCF4D368C0 49] Android_Mali_G76, [000001DCF3CE8500][000001DCF4D74A40 49] Android_Mali_G76_Vulkan, [000001DCF3C94C00][000001DCF4D78BC0 49] Android_Mali_G77, [000001DCF3CE8600][000001DCE84EAD40 49] Android_Mali_G77_Vulkan, [000001DCF3C96400][000001DCE850EEC0 49] Android_Mali_G78, [000001DCF3CE8D00][000001DCE8493000 49] Android_Mali_G78_Vulkan, [000001DCF3C97D00][000001DCE8513140 49] Android_Mali_G710, [000001DCF3CEAB00][000001DCE8517280 49] Android_Mali_G710_Vulkan, [000001DCF3C96A00][000001DCE851B3C0 49] Android_Vulkan_SM5, [000001DCF3CE9A00][000001DCE8631540 49] Android_PowerVR_G6xxx, [000001DCF3C94500][000001DCF58F76C0 49] Android_PowerVR_GT7xxx, [000001DCF3CE8200][000001DCF58FB840 49] Android_PowerVR_GE8xxx, [000001DCF3C97B00][000001DCE86359C0 49] Android_PowerVR_GM9xxx, [000001DCF3CEA100][000001DCE8639B40 49] Android_PowerVR_GM9xxx_Vulkan, [000001DCF3C95F00][000001DCF5C28140 49] Android_TegraK1, [000001DCF3CE8A00][000001DCF5C2C2C0 49] Android_Unknown_Vulkan, [000001DCF3C97900][000001DCE8640440 49] Lumin, [000001DCF3CE9100][000001DCE86445C0 49] Lumin_Desktop, [000001DCF3C96000][000001DCE8648740 49] HoloLens, 
+[2025.09.10-14.06.50:700][  0]LogMeshReduction: Using QuadricMeshReduction for automatic static mesh reduction
+[2025.09.10-14.06.50:700][  0]LogMeshReduction: Using SimplygonMeshReduction for automatic skeletal mesh reduction
+[2025.09.10-14.06.50:700][  0]LogMeshReduction: Using ProxyLODMeshReduction for automatic mesh merging
+[2025.09.10-14.06.50:700][  0]LogMeshReduction: No distributed automatic mesh merging module available
+[2025.09.10-14.06.50:700][  0]LogMeshMerging: No distributed automatic mesh merging module available
+[2025.09.10-14.06.50:709][  0]LogNetVersion: MyProject3 1.0.0, NetCL: 17155196, EngineNetVer: 17, GameNetVer: 0 (Checksum: 3986482189)
+[2025.09.10-14.06.50:946][  0]LogTexture: Default maximum texture size for cubemaps generated from long-lat sources has been changed from 512 to unlimited. In order to preserve old behaiour for '/Engine/MapTemplates/Sky/DaylightAmbientCubemap.DaylightAmbientCubemap', its maximum texture size has been explicitly set to 512.
+[2025.09.10-14.06.50:983][  0]LogHMD: PokeAHoleMaterial loaded successfully
+[2025.09.10-14.06.50:987][  0]LogUObjectArray: 17178 objects as part of root set at end of initial load.
+[2025.09.10-14.06.50:987][  0]LogUObjectAllocator: 4302048 out of 0 bytes used by permanent object pool.
+[2025.09.10-14.06.50:987][  0]LogUObjectArray: CloseDisregardForGC: 0/0 objects in disregard for GC pool
+[2025.09.10-14.06.51:071][  0]LogNiagaraDebuggerClient: Niagara Debugger Client Initialized | Session: 92CB290B48DB66439A5281905A88596E | Instance: C65BF64C4A10FFE0D0114DB6CF885D5F (PC070206BIEL-10776).
+[2025.09.10-14.06.51:142][  0]LogPython: Using Python 3.7.7
+[2025.09.10-14.06.51:515][  0]LogTcpMessaging: Initializing TcpMessaging bridge
+[2025.09.10-14.06.51:517][  0]LogUdpMessaging: Initializing bridge on interface 0.0.0.0:0 to multicast group 230.0.0.1:6666.
+[2025.09.10-14.06.51:679][  0]LogOpenImageDenoise: OIDN starting up
+[2025.09.10-14.06.51:737][  0]LogAndroidPermission: UAndroidPermissionCallbackProxy::GetInstance
+[2025.09.10-14.06.51:749][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2025.09.10-14.06.51:750][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2025.09.10-14.06.51:823][  0]SourceControl: Source control is disabled
+[2025.09.10-14.06.51:823][  0]SourceControl: Source control is disabled
+[2025.09.10-14.06.51:825][  0]SourceControl: Source control is disabled
+[2025.09.10-14.06.51:827][  0]SourceControl: Source control is disabled
+[2025.09.10-14.06.51:830][  0]SourceControl: Source control is disabled
+[2025.09.10-14.06.51:833][  0]LogUProjectInfo: Found projects:
+[2025.09.10-14.06.51:842][  0]LogCollectionManager: Loaded 0 collections in 0.001057 seconds
+[2025.09.10-14.06.51:855][  0]LogFileCache: Scanning file cache for directory 'C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/Collections/' took 0.00s
+[2025.09.10-14.06.51:856][  0]LogFileCache: Scanning file cache for directory 'C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Content/Developers/uczen/Collections/' took 0.00s
+[2025.09.10-14.06.51:856][  0]LogFileCache: Scanning file cache for directory 'C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Content/Collections/' took 0.00s
+[2025.09.10-14.06.51:856][  0]LogOcInput: OculusInput pre-init called
+[2025.09.10-14.06.52:009][  0]LogEngine: Initializing Engine...
+[2025.09.10-14.06.52:011][  0]LogHMD: Failed to enumerate extensions. Please check that you have a valid OpenXR runtime installed.
+[2025.09.10-14.06.52:011][  0]LogHMD: Failed to initialize OpenVR with code 110
+[2025.09.10-14.06.52:011][  0]LogMagicLeap: Warning: VR disabled because ZI is not enabled.  To enable, in the editor, Edit -> Project Settings -> Plugins -> Magic Leap Plugin -> Enable Zero Iteration
+[2025.09.10-14.06.52:011][  0]LogStats: UGameplayTagsManager::InitializeManager -  0.000 s
+[2025.09.10-14.06.52:084][  0]LogInit: Initializing FReadOnlyCVARCache
+[2025.09.10-14.06.52:089][  0]LogAIModule: Creating AISystem for world Untitled
+[2025.09.10-14.06.52:096][  0]LogAudio: Display: Initializing Audio Device Manager...
+[2025.09.10-14.06.52:097][  0]LogAudio: Display: Loading Default Audio Settings Objects...
+[2025.09.10-14.06.52:098][  0]LogAudio: Display: No default SoundConcurrencyObject specified (or failed to load).
+[2025.09.10-14.06.52:098][  0]LogAudio: Display: Audio Device Manager Initialized
+[2025.09.10-14.06.52:098][  0]LogAudio: Display: Creating Audio Device:                 Id: 1, Scope: Shared, Realtime: True
+[2025.09.10-14.06.52:098][  0]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.09.10-14.06.52:098][  0]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.09.10-14.06.52:098][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.09.10-14.06.52:098][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.09.10-14.06.52:098][  0]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2025.09.10-14.06.52:098][  0]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.09.10-14.06.52:098][  0]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2025.09.10-14.06.52:098][  0]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.09.10-14.06.52:098][  0]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.09.10-14.06.52:098][  0]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.09.10-14.06.52:098][  0]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.09.10-14.06.52:098][  0]LogAudioMixer: Display: Initializing audio mixer.
+[2025.09.10-14.06.52:105][  0]LogAudioMixer: Display: 0: FrontLeft
+[2025.09.10-14.06.52:105][  0]LogAudioMixer: Display: 1: FrontRight
+[2025.09.10-14.06.52:122][  0]LogAudioMixer: Display: Using Audio Device VG248 (3 — NVIDIA High Definition Audio)
+[2025.09.10-14.06.52:123][  0]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.09.10-14.06.52:124][  0]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.09.10-14.06.52:124][  0]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.09.10-14.06.52:125][  0]LogAudioMixer: Display: Creating Master Submix 'MasterEQSubmixDefault'
+[2025.09.10-14.06.52:125][  0]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called
+[2025.09.10-14.06.52:125][  0]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048
+[2025.09.10-14.06.52:125][  0]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal()
+[2025.09.10-14.06.52:125][  0]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time
+[2025.09.10-14.06.52:125][  0]LogInit: FAudioDevice initialized.
+[2025.09.10-14.06.52:125][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'Untitled'.
+[2025.09.10-14.06.52:126][  0]LogNetVersion: Set ProjectVersion to 1.0.0.0. Version Checksum will be recalculated on next use.
+[2025.09.10-14.06.52:163][  0]LogDerivedDataCache: Saved boot cache 0.04s 94MB C:/Users/uczen/AppData/Local/UnrealEngine/4.27/DerivedDataCache/Boot.ddc.
+[2025.09.10-14.06.52:163][  0]LogInit: Texture streaming: Enabled
+[2025.09.10-14.06.52:170][  0]LogAnalytics: Display: [UEEditor.Rocket.Release] APIServer = https://datarouter.ol.epicgames.com/. AppVersion = 4.27.2-18319896+++UE4+Release-4.27
+[2025.09.10-14.06.52:172][  0]LogEngineSessionManager: EngineSessionManager initialized
+[2025.09.10-14.06.52:172][  0]LogEditorSessionSummary: Verbose: Initializing EditorSessionSummaryWriter for editor session tracking
+[2025.09.10-14.06.52:173][  0]LogEditorSessionSummary: EditorSessionSummaryWriter initialized
+[2025.09.10-14.06.52:185][  0]LogInit: Transaction tracking system initialized
+[2025.09.10-14.06.52:197][  0]BlueprintLog: New page: Editor Load
+[2025.09.10-14.06.52:232][  0]LocalizationService: Localization service is disabled
+[2025.09.10-14.06.52:245][  0]TimingProfiler: Initialize
+[2025.09.10-14.06.52:245][  0]TimingProfiler: OnSessionChanged
+[2025.09.10-14.06.52:245][  0]LoadingProfiler: Initialize
+[2025.09.10-14.06.52:245][  0]LoadingProfiler: OnSessionChanged
+[2025.09.10-14.06.52:245][  0]NetworkingProfiler: Initialize
+[2025.09.10-14.06.52:245][  0]NetworkingProfiler: OnSessionChanged
+[2025.09.10-14.06.52:245][  0]MemoryProfiler: Initialize
+[2025.09.10-14.06.52:245][  0]MemoryProfiler: OnSessionChanged
+[2025.09.10-14.06.52:328][  0]LogCook: Display: CookSettings for Memory: MemoryMaxUsedVirtual 0MiB, MemoryMaxUsedPhysical 16384MiB, MemoryMinFreeVirtual 0MiB, MemoryMinFreePhysical 1024MiB
+[2025.09.10-14.06.52:328][  0]LogCook: Display: Mobile HDR setting 1
+[2025.09.10-14.06.52:436][  0]LogFileCache: Scanning file cache for directory 'C:/Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Content/' took 0.00s
+[2025.09.10-14.06.52:554][  0]LogInit: Display: Engine is initialized. Leaving FEngineLoop::Init()
+[2025.09.10-14.06.52:556][  0]SourceControl: Source control is disabled
+[2025.09.10-14.06.52:556][  0]LogUnrealEdMisc: Loading editor; pre map load, took 4.259
+[2025.09.10-14.06.52:556][  0]Cmd: MAP LOAD FILE="../../../../../../Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Content/ThirdPersonBP/Maps/ThirdPersonExampleMap.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=3
+[2025.09.10-14.06.52:556][  0]LightingResults: New page: Lighting Build
+[2025.09.10-14.06.52:557][  0]LogWorld: UWorld::CleanupWorld for Untitled, bSessionEnded=true, bCleanupResources=true
+[2025.09.10-14.06.52:557][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.09.10-14.06.52:557][  0]MapCheck: New page: Map Check
+[2025.09.10-14.06.52:557][  0]LightingResults: New page: Lighting Build
+[2025.09.10-14.06.52:567][  0]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.09.10-14.06.52:569][  0]LogUObjectHash: Compacting FUObjectHashTables data took   0.51ms
+[2025.09.10-14.06.52:873][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'ThirdPersonExampleMap'.
+[2025.09.10-14.06.52:874][  0]LogAIModule: Creating AISystem for world ThirdPersonExampleMap
+[2025.09.10-14.06.52:878][  0]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2025.09.10-14.06.52:883][  0]LogUObjectHash: Compacting FUObjectHashTables data took   0.56ms
+[2025.09.10-14.06.52:884][  0]Cmd: MAP CHECKDEP NOCLEARLOG
+[2025.09.10-14.06.52:884][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0,111ms to complete.
+[2025.09.10-14.06.52:884][  0]LogFileHelpers: Loading map 'ThirdPersonExampleMap' took 0.328
+[2025.09.10-14.06.52:885][  0]LogUnrealEdMisc: Total Editor Startup Time, took 4.588
+[2025.09.10-14.06.53:010][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.09.10-14.06.53:014][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.09.10-14.06.53:017][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.09.10-14.06.53:021][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.09.10-14.06.53:030][  0]LogNativeClassHierarchy: Verbose: Native class hierarchy populated in 0.0065 seconds. Added 3822 classes and 928 folders.
+[2025.09.10-14.06.53:031][  0]LogNativeClassHierarchy: Verbose: Native class hierarchy updated for 'WidgetCarousel' in 0.0001 seconds. Added 0 classes and 0 folders.
+[2025.09.10-14.06.53:032][  0]LogPakFile: PakFile PrimaryIndexSize=187
+[2025.09.10-14.06.53:032][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2025.09.10-14.06.53:032][  0]LogPakFile: PakFile FullDirectoryIndexSize=148
+[2025.09.10-14.06.53:032][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/FP_FirstPerson.upack' (chunk index -1, root 'root:/') mounted
+[2025.09.10-14.06.53:032][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/FP_FirstPerson.upack)
+[2025.09.10-14.06.53:032][  0]LogPakFile: OnPakFileMounted2Time == 0.000036
+[2025.09.10-14.06.53:032][  0]LogPakFile: PakFile PrimaryIndexSize=189
+[2025.09.10-14.06.53:032][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2025.09.10-14.06.53:032][  0]LogPakFile: PakFile FullDirectoryIndexSize=152
+[2025.09.10-14.06.53:032][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/FP_FirstPersonBP.upack' (chunk index -1, root 'root:/') mounted
+[2025.09.10-14.06.53:033][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/FP_FirstPersonBP.upack)
+[2025.09.10-14.06.53:033][  0]LogPakFile: OnPakFileMounted2Time == 0.000024
+[2025.09.10-14.06.53:033][  0]LogPakFile: PakFile PrimaryIndexSize=191
+[2025.09.10-14.06.53:033][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2025.09.10-14.06.53:033][  0]LogPakFile: PakFile FullDirectoryIndexSize=160
+[2025.09.10-14.06.53:033][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/MobileStarterContent.upack' (chunk index -1, root 'root:/') mounted
+[2025.09.10-14.06.53:033][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/MobileStarterContent.upack)
+[2025.09.10-14.06.53:033][  0]LogPakFile: OnPakFileMounted2Time == 0.000021
+[2025.09.10-14.06.53:033][  0]LogPakFile: PakFile PrimaryIndexSize=185
+[2025.09.10-14.06.53:033][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2025.09.10-14.06.53:033][  0]LogPakFile: PakFile FullDirectoryIndexSize=148
+[2025.09.10-14.06.53:033][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/StarterContent.upack' (chunk index -1, root 'root:/') mounted
+[2025.09.10-14.06.53:033][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/StarterContent.upack)
+[2025.09.10-14.06.53:033][  0]LogPakFile: OnPakFileMounted2Time == 0.000022
+[2025.09.10-14.06.53:033][  0]LogPakFile: PakFile PrimaryIndexSize=190
+[2025.09.10-14.06.53:033][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2025.09.10-14.06.53:033][  0]LogPakFile: PakFile FullDirectoryIndexSize=154
+[2025.09.10-14.06.53:033][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_2DSideScroller.upack' (chunk index -1, root 'root:/') mounted
+[2025.09.10-14.06.53:033][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_2DSideScroller.upack)
+[2025.09.10-14.06.53:033][  0]LogPakFile: OnPakFileMounted2Time == 0.000020
+[2025.09.10-14.06.53:034][  0]LogPakFile: PakFile PrimaryIndexSize=192
+[2025.09.10-14.06.53:034][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2025.09.10-14.06.53:034][  0]LogPakFile: PakFile FullDirectoryIndexSize=158
+[2025.09.10-14.06.53:034][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_2DSideScrollerBP.upack' (chunk index -1, root 'root:/') mounted
+[2025.09.10-14.06.53:034][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_2DSideScrollerBP.upack)
+[2025.09.10-14.06.53:034][  0]LogPakFile: OnPakFileMounted2Time == 0.000020
+[2025.09.10-14.06.53:034][  0]LogPakFile: PakFile PrimaryIndexSize=182
+[2025.09.10-14.06.53:034][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2025.09.10-14.06.53:034][  0]LogPakFile: PakFile FullDirectoryIndexSize=138
+[2025.09.10-14.06.53:034][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_Flying.upack' (chunk index -1, root 'root:/') mounted
+[2025.09.10-14.06.53:034][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_Flying.upack)
+[2025.09.10-14.06.53:034][  0]LogPakFile: OnPakFileMounted2Time == 0.000020
+[2025.09.10-14.06.53:034][  0]LogPakFile: PakFile PrimaryIndexSize=184
+[2025.09.10-14.06.53:034][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2025.09.10-14.06.53:034][  0]LogPakFile: PakFile FullDirectoryIndexSize=142
+[2025.09.10-14.06.53:034][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_FlyingBP.upack' (chunk index -1, root 'root:/') mounted
+[2025.09.10-14.06.53:034][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_FlyingBP.upack)
+[2025.09.10-14.06.53:034][  0]LogPakFile: OnPakFileMounted2Time == 0.000019
+[2025.09.10-14.06.53:034][  0]LogPakFile: PakFile PrimaryIndexSize=188
+[2025.09.10-14.06.53:034][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2025.09.10-14.06.53:034][  0]LogPakFile: PakFile FullDirectoryIndexSize=150
+[2025.09.10-14.06.53:034][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_HandheldARBP.upack' (chunk index -1, root 'root:/') mounted
+[2025.09.10-14.06.53:034][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_HandheldARBP.upack)
+[2025.09.10-14.06.53:034][  0]LogPakFile: OnPakFileMounted2Time == 0.000019
+[2025.09.10-14.06.53:035][  0]LogPakFile: PakFile PrimaryIndexSize=182
+[2025.09.10-14.06.53:035][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2025.09.10-14.06.53:035][  0]LogPakFile: PakFile FullDirectoryIndexSize=138
+[2025.09.10-14.06.53:035][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_Puzzle.upack' (chunk index -1, root 'root:/') mounted
+[2025.09.10-14.06.53:035][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_Puzzle.upack)
+[2025.09.10-14.06.53:035][  0]LogPakFile: OnPakFileMounted2Time == 0.000020
+[2025.09.10-14.06.53:035][  0]LogPakFile: PakFile PrimaryIndexSize=184
+[2025.09.10-14.06.53:035][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2025.09.10-14.06.53:035][  0]LogPakFile: PakFile FullDirectoryIndexSize=142
+[2025.09.10-14.06.53:035][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_PuzzleBP.upack' (chunk index -1, root 'root:/') mounted
+[2025.09.10-14.06.53:035][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_PuzzleBP.upack)
+[2025.09.10-14.06.53:035][  0]LogPakFile: OnPakFileMounted2Time == 0.000019
+[2025.09.10-14.06.53:035][  0]LogPakFile: PakFile PrimaryIndexSize=183
+[2025.09.10-14.06.53:035][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2025.09.10-14.06.53:035][  0]LogPakFile: PakFile FullDirectoryIndexSize=140
+[2025.09.10-14.06.53:035][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_Rolling.upack' (chunk index -1, root 'root:/') mounted
+[2025.09.10-14.06.53:035][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_Rolling.upack)
+[2025.09.10-14.06.53:035][  0]LogPakFile: OnPakFileMounted2Time == 0.000019
+[2025.09.10-14.06.53:036][  0]LogPakFile: PakFile PrimaryIndexSize=185
+[2025.09.10-14.06.53:036][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2025.09.10-14.06.53:036][  0]LogPakFile: PakFile FullDirectoryIndexSize=144
+[2025.09.10-14.06.53:036][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_RollingBP.upack' (chunk index -1, root 'root:/') mounted
+[2025.09.10-14.06.53:036][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_RollingBP.upack)
+[2025.09.10-14.06.53:036][  0]LogPakFile: OnPakFileMounted2Time == 0.000019
+[2025.09.10-14.06.53:036][  0]LogPakFile: PakFile PrimaryIndexSize=188
+[2025.09.10-14.06.53:036][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2025.09.10-14.06.53:036][  0]LogPakFile: PakFile FullDirectoryIndexSize=150
+[2025.09.10-14.06.53:036][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_SideScroller.upack' (chunk index -1, root 'root:/') mounted
+[2025.09.10-14.06.53:036][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_SideScroller.upack)
+[2025.09.10-14.06.53:036][  0]LogPakFile: OnPakFileMounted2Time == 0.000019
+[2025.09.10-14.06.53:036][  0]LogPakFile: PakFile PrimaryIndexSize=190
+[2025.09.10-14.06.53:036][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2025.09.10-14.06.53:036][  0]LogPakFile: PakFile FullDirectoryIndexSize=154
+[2025.09.10-14.06.53:036][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_SideScrollerBP.upack' (chunk index -1, root 'root:/') mounted
+[2025.09.10-14.06.53:036][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_SideScrollerBP.upack)
+[2025.09.10-14.06.53:036][  0]LogPakFile: OnPakFileMounted2Time == 0.000019
+[2025.09.10-14.06.53:036][  0]LogPakFile: PakFile PrimaryIndexSize=187
+[2025.09.10-14.06.53:036][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2025.09.10-14.06.53:036][  0]LogPakFile: PakFile FullDirectoryIndexSize=148
+[2025.09.10-14.06.53:036][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_ThirdPerson.upack' (chunk index -1, root 'root:/') mounted
+[2025.09.10-14.06.53:036][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_ThirdPerson.upack)
+[2025.09.10-14.06.53:036][  0]LogPakFile: OnPakFileMounted2Time == 0.000019
+[2025.09.10-14.06.53:037][  0]LogPakFile: PakFile PrimaryIndexSize=189
+[2025.09.10-14.06.53:037][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2025.09.10-14.06.53:037][  0]LogPakFile: PakFile FullDirectoryIndexSize=152
+[2025.09.10-14.06.53:037][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_ThirdPersonBP.upack' (chunk index -1, root 'root:/') mounted
+[2025.09.10-14.06.53:037][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_ThirdPersonBP.upack)
+[2025.09.10-14.06.53:037][  0]LogPakFile: OnPakFileMounted2Time == 0.000019
+[2025.09.10-14.06.53:037][  0]LogPakFile: PakFile PrimaryIndexSize=183
+[2025.09.10-14.06.53:037][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2025.09.10-14.06.53:037][  0]LogPakFile: PakFile FullDirectoryIndexSize=140
+[2025.09.10-14.06.53:037][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_TopDown.upack' (chunk index -1, root 'root:/') mounted
+[2025.09.10-14.06.53:037][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_TopDown.upack)
+[2025.09.10-14.06.53:037][  0]LogPakFile: OnPakFileMounted2Time == 0.000024
+[2025.09.10-14.06.53:037][  0]LogPakFile: PakFile PrimaryIndexSize=185
+[2025.09.10-14.06.53:037][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2025.09.10-14.06.53:037][  0]LogPakFile: PakFile FullDirectoryIndexSize=144
+[2025.09.10-14.06.53:037][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_TopDownBP.upack' (chunk index -1, root 'root:/') mounted
+[2025.09.10-14.06.53:037][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_TopDownBP.upack)
+[2025.09.10-14.06.53:037][  0]LogPakFile: OnPakFileMounted2Time == 0.000019
+[2025.09.10-14.06.53:037][  0]LogPakFile: PakFile PrimaryIndexSize=185
+[2025.09.10-14.06.53:037][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2025.09.10-14.06.53:037][  0]LogPakFile: PakFile FullDirectoryIndexSize=144
+[2025.09.10-14.06.53:037][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_TwinStick.upack' (chunk index -1, root 'root:/') mounted
+[2025.09.10-14.06.53:037][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_TwinStick.upack)
+[2025.09.10-14.06.53:037][  0]LogPakFile: OnPakFileMounted2Time == 0.000020
+[2025.09.10-14.06.53:038][  0]LogPakFile: PakFile PrimaryIndexSize=187
+[2025.09.10-14.06.53:038][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2025.09.10-14.06.53:038][  0]LogPakFile: PakFile FullDirectoryIndexSize=148
+[2025.09.10-14.06.53:038][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_TwinStickBP.upack' (chunk index -1, root 'root:/') mounted
+[2025.09.10-14.06.53:038][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_TwinStickBP.upack)
+[2025.09.10-14.06.53:038][  0]LogPakFile: OnPakFileMounted2Time == 0.000019
+[2025.09.10-14.06.53:038][  0]LogPakFile: PakFile PrimaryIndexSize=183
+[2025.09.10-14.06.53:038][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2025.09.10-14.06.53:038][  0]LogPakFile: PakFile FullDirectoryIndexSize=140
+[2025.09.10-14.06.53:038][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_Vehicle.upack' (chunk index -1, root 'root:/') mounted
+[2025.09.10-14.06.53:038][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_Vehicle.upack)
+[2025.09.10-14.06.53:038][  0]LogPakFile: OnPakFileMounted2Time == 0.000022
+[2025.09.10-14.06.53:038][  0]LogPakFile: PakFile PrimaryIndexSize=186
+[2025.09.10-14.06.53:038][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2025.09.10-14.06.53:038][  0]LogPakFile: PakFile FullDirectoryIndexSize=146
+[2025.09.10-14.06.53:038][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_VehicleAdv.upack' (chunk index -1, root 'root:/') mounted
+[2025.09.10-14.06.53:038][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_VehicleAdv.upack)
+[2025.09.10-14.06.53:038][  0]LogPakFile: OnPakFileMounted2Time == 0.000020
+[2025.09.10-14.06.53:038][  0]LogPakFile: PakFile PrimaryIndexSize=188
+[2025.09.10-14.06.53:038][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2025.09.10-14.06.53:038][  0]LogPakFile: PakFile FullDirectoryIndexSize=150
+[2025.09.10-14.06.53:038][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_VehicleAdvBP.upack' (chunk index -1, root 'root:/') mounted
+[2025.09.10-14.06.53:038][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_VehicleAdvBP.upack)
+[2025.09.10-14.06.53:038][  0]LogPakFile: OnPakFileMounted2Time == 0.000019
+[2025.09.10-14.06.53:039][  0]LogPakFile: PakFile PrimaryIndexSize=185
+[2025.09.10-14.06.53:039][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2025.09.10-14.06.53:039][  0]LogPakFile: PakFile FullDirectoryIndexSize=144
+[2025.09.10-14.06.53:039][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_VehicleBP.upack' (chunk index -1, root 'root:/') mounted
+[2025.09.10-14.06.53:039][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_VehicleBP.upack)
+[2025.09.10-14.06.53:039][  0]LogPakFile: OnPakFileMounted2Time == 0.000019
+[2025.09.10-14.06.53:039][  0]LogPakFile: PakFile PrimaryIndexSize=192
+[2025.09.10-14.06.53:039][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2025.09.10-14.06.53:039][  0]LogPakFile: PakFile FullDirectoryIndexSize=158
+[2025.09.10-14.06.53:039][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_VirtualRealityBP.upack' (chunk index -1, root 'root:/') mounted
+[2025.09.10-14.06.53:039][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_VirtualRealityBP.upack)
+[2025.09.10-14.06.53:039][  0]LogPakFile: OnPakFileMounted2Time == 0.000021
+[2025.09.10-14.06.53:062][  0]LogNativeClassHierarchy: Verbose: Native class hierarchy updated for 'AddContentDialog' in 0.0002 seconds. Added 0 classes and 0 folders.
+[2025.09.10-14.06.53:063][  0]LogNativeClassHierarchy: Verbose: Native class hierarchy updated for 'SceneOutliner' in 0.0002 seconds. Added 2 classes and 0 folders.
+[2025.09.10-14.06.53:104][  0]LogSlate: Took 0.000170 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' (155K)
+[2025.09.10-14.06.53:105][  0]LogSlate: Took 0.000133 seconds to synchronously load lazily loaded font '../../../Engine/Content/Editor/Slate/Fonts/FontAwesome.ttf' (139K)
+[2025.09.10-14.06.53:106][  0]LogSlate: Took 0.000108 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Bold.ttf' (160K)
+[2025.09.10-14.06.53:160][  0]LogRenderer: Reallocating scene render targets to support 1208x572 Format 10 NumSamples 1 (Frame:1).
+[2025.09.10-14.06.53:271][  0]LogNativeClassHierarchy: Verbose: Native class hierarchy updated for 'HierarchicalLODOutliner' in 0.0002 seconds. Added 0 classes and 0 folders.
+[2025.09.10-14.06.53:271][  0]LogInput: Warning: Action Jump uses invalid key OculusGo_Left_Trigger_Click.
+[2025.09.10-14.06.53:271][  0]LogInput: Warning: Action ResetVR uses invalid key OculusGo_Left_Trackpad_Click.
+[2025.09.10-14.06.53:271][  0]LogInput: Warning: Use -RemoveInvalidKeys to remove instances of these keys from the action mapping.
+[2025.09.10-14.06.53:271][  0]LogLoad: (Engine Initialization) Total time: 4.97 seconds
+[2025.09.10-14.06.53:271][  0]LogLoad: (Engine Initialization) Total Blueprint compile time: 0.00 seconds
+[2025.09.10-14.06.53:303][  0]LogAssetRegistry: Asset discovery search completed in 2.8200 seconds
+[2025.09.10-14.06.53:306][  0]LogCollectionManager: Fixed up redirectors for 0 collections in 0.000002 seconds (updated 0 objects)
+[2025.09.10-14.06.53:306][  0]LogContentStreaming: Texture pool size now 1000 MB
+[2025.09.10-14.06.53:420][  2]LogSlate: Took 0.000168 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' (167K)
+[2025.09.10-14.06.57:048][416]LogTemp: Repeating last play command: Selected Viewport
+[2025.09.10-14.06.57:051][416]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.09.10-14.06.57:051][416]PIE: New page: PIE session: ThirdPersonExampleMap (10 wrz 2025, 18:06:57)
+[2025.09.10-14.06.57:052][416]LogOnline: OSS: Creating online subsystem instance for: NULL
+[2025.09.10-14.06.57:053][416]LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for module [NULL]
+[2025.09.10-14.06.57:053][416]LogPlayLevel: Creating play world package: /Game/ThirdPersonBP/Maps/UEDPIE_0_ThirdPersonExampleMap
+[2025.09.10-14.06.57:062][416]LogPlayLevel: PIE: StaticDuplicateObject took: (0.009396s)
+[2025.09.10-14.06.57:063][416]LogAIModule: Creating AISystem for world ThirdPersonExampleMap
+[2025.09.10-14.06.57:063][416]LogPlayLevel: PIE: World Init took: (0.000825s)
+[2025.09.10-14.06.57:063][416]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPersonBP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap to /Game/ThirdPersonBP/Maps/UEDPIE_0_ThirdPersonExampleMap.ThirdPersonExampleMap (0.010329s)
+[2025.09.10-14.06.57:069][416]LogUObjectHash: Compacting FUObjectHashTables data took   0.42ms
+[2025.09.10-14.06.57:069][416]LogAudio: Display: Creating Audio Device:                 Id: 2, Scope: Unique, Realtime: True
+[2025.09.10-14.06.57:069][416]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.09.10-14.06.57:069][416]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.09.10-14.06.57:069][416]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.09.10-14.06.57:069][416]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.09.10-14.06.57:069][416]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2025.09.10-14.06.57:069][416]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.09.10-14.06.57:069][416]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2025.09.10-14.06.57:069][416]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.09.10-14.06.57:070][416]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.09.10-14.06.57:070][416]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.09.10-14.06.57:070][416]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.09.10-14.06.57:070][416]LogAudioMixer: Display: Initializing audio mixer.
+[2025.09.10-14.06.57:072][416]LogAudioMixer: Display: 0: FrontLeft
+[2025.09.10-14.06.57:072][416]LogAudioMixer: Display: 1: FrontRight
+[2025.09.10-14.06.57:077][416]LogAudioMixer: Display: Using Audio Device VG248 (3 — NVIDIA High Definition Audio)
+[2025.09.10-14.06.57:078][416]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.09.10-14.06.57:078][416]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.09.10-14.06.57:078][416]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.09.10-14.06.57:078][416]LogAudioMixer: Display: Creating Master Submix 'MasterEQSubmixDefault'
+[2025.09.10-14.06.57:078][416]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called
+[2025.09.10-14.06.57:078][416]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048
+[2025.09.10-14.06.57:079][416]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal()
+[2025.09.10-14.06.57:079][416]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time
+[2025.09.10-14.06.57:079][416]LogInit: FAudioDevice initialized.
+[2025.09.10-14.06.57:079][416]LogAudio: Display: Audio Device (ID: 2) registered with world 'ThirdPersonExampleMap'.
+[2025.09.10-14.06.57:087][416]LogLoad: Game class is 'ThirdPersonGameMode_C'
+[2025.09.10-14.06.57:089][416]LogWorld: Bringing World /Game/ThirdPersonBP/Maps/UEDPIE_0_ThirdPersonExampleMap.ThirdPersonExampleMap up for play (max tick rate 0) at 2025.09.10-16.06.57
+[2025.09.10-14.06.57:089][416]LogWorld: Bringing up level for play took: 0.001155
+[2025.09.10-14.06.57:089][416]LogOnline: OSS: Creating online subsystem instance for: :Context_1
+[2025.09.10-14.06.57:091][416]LogNativeClassHierarchy: Verbose: Native class hierarchy updated for 'MovieSceneCapture' in 0.0002 seconds. Added 20 classes and 0 folders.
+[2025.09.10-14.06.57:091][416]PIE: Server logged in
+[2025.09.10-14.06.57:092][416]PIE: Play in editor total start time 0,042 seconds.
+[2025.09.10-14.08.37:702][482]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.09.10-14.08.37:702][482]LogWorld: BeginTearingDown for /Game/ThirdPersonBP/Maps/UEDPIE_0_ThirdPersonExampleMap
+[2025.09.10-14.08.37:703][482]LogWorld: UWorld::CleanupWorld for ThirdPersonExampleMap, bSessionEnded=true, bCleanupResources=true
+[2025.09.10-14.08.37:703][482]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.09.10-14.08.37:716][482]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.09.10-14.08.37:719][482]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.09.10-14.08.37:727][482]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.09.10-14.08.37:727][482]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2025.09.10-14.08.37:728][482]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2025.09.10-14.08.37:744][482]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.09.10-14.08.37:746][482]LogUObjectHash: Compacting FUObjectHashTables data took   1.36ms
+[2025.09.10-14.08.37:777][484]LogPlayLevel: Display: Destroying online subsystem :Context_1
+[2025.09.10-14.08.41:905][826]LogActorFactory: Actor Factory created Cube
+[2025.09.10-14.08.45:689][268]LogActorFactory: Actor Factory created Cube
+[2025.09.10-14.09.04:364][469]LogEditorViewport: Clicking on Actor (LMB): StaticMeshActor (Floor)
+[2025.09.10-14.09.05:111][556]LogEditorViewport: Clicking on Actor (LMB): StaticMeshActor (Wall7)
+[2025.09.10-14.09.06:322][698]LogEditorViewport: Clicking on Actor (LMB): BP_Sky_Sphere_C (SkySphereBlueprint)
+[2025.09.10-14.09.06:353][700]LogEditorViewport: Clicking on Component (LMB): StaticMeshComponent (SkySphereMesh)
+[2025.09.10-14.09.08:364][939]LogSlate: Took 0.000098 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' (167K)
+[2025.09.10-14.09.08:386][939]LogUObjectHash: Compacting FUObjectHashTables data took   0.47ms
+[2025.09.10-14.09.08:399][939]LogSavePackage: Moving '../../../../../../Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/ThirdPersonExampleMap472DEB2B464114109E0EDA8EF857E03B.tmp' to '../../../../../../Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Content/ThirdPersonBP/Maps/ThirdPersonExampleMap.umap'
+[2025.09.10-14.09.08:491][939]LogSavePackage: Moving '../../../../../../Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/ThirdPersonExampleMap_BuiltData1DDF099341A10E671351628B2D641852.tmp' to '../../../../../../Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Content/ThirdPersonBP/Maps/ThirdPersonExampleMap_BuiltData.uasset'
+[2025.09.10-14.09.08:505][939]AssetCheck: New page: Asset Save: multiple assets
+[2025.09.10-14.09.08:505][939]LogContentValidation: Display: Validating MapBuildDataRegistry /Game/ThirdPersonBP/Maps/ThirdPersonExampleMap_BuiltData.ThirdPersonExampleMap_BuiltData
+[2025.09.10-14.09.08:505][939]LogContentValidation: Display: Validating World /Game/ThirdPersonBP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap
+[2025.09.10-14.09.18:107][ 83]LogEditorViewport: Clicking on Actor (LMB): DirectionalLight (Light Source)
+[2025.09.10-14.09.46:778][504]LogEditorViewport: Clicking on Actor (LMB): StaticMeshActor (Floor)
+[2025.09.10-14.09.47:906][635]LogEditorViewport: Clicking on Actor (LMB): BP_Sky_Sphere_C (SkySphereBlueprint)
+[2025.09.10-14.09.49:529][825]LogUObjectHash: Compacting FUObjectHashTables data took   0.19ms
+[2025.09.10-14.09.49:541][825]LogSavePackage: Moving '../../../../../../Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/ThirdPersonExampleMap06EA1F904FE917302E069DA841BE2288.tmp' to '../../../../../../Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Content/ThirdPersonBP/Maps/ThirdPersonExampleMap.umap'
+[2025.09.10-14.09.49:600][825]LogSavePackage: Moving '../../../../../../Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Saved/ThirdPersonExampleMap_BuiltDataBF75087844D45A3080C8AEB4322BC559.tmp' to '../../../../../../Users/uczen/Documents/GitHub/anastasiiademchuk/MyProject3/Content/ThirdPersonBP/Maps/ThirdPersonExampleMap_BuiltData.uasset'
+[2025.09.10-14.09.49:609][825]AssetCheck: New page: Asset Save: multiple assets
+[2025.09.10-14.09.49:609][825]LogContentValidation: Display: Validating MapBuildDataRegistry /Game/ThirdPersonBP/Maps/ThirdPersonExampleMap_BuiltData.ThirdPersonExampleMap_BuiltData
+[2025.09.10-14.09.49:609][825]LogContentValidation: Display: Validating World /Game/ThirdPersonBP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap
